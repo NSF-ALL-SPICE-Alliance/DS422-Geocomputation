@@ -13,7 +13,7 @@ Students present from a knitted `.qmd` rendered to `.html` that is submitted to 
  
 - [ ] `.qmd` file is in the DS422 repository
 - [ ] Knitted `.html` file is in the DS422 repository
-- [ ] Presentation was given from the knitted `.html`
+- [ ] 5 minute Presentation was given from the knitted `.html`
 ---
  
 ## Score summary
